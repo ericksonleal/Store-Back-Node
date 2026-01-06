@@ -1,0 +1,8 @@
+Express
+npm install express
+
+Nodemon
+npm install nodemon
+
+Cors:
+npm install cors
